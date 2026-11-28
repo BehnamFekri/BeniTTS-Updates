@@ -1,7 +1,7 @@
 {
   "app": {
-    "version": "1.5.1",
-    "apkUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/BeniTTS_VTS-1.5.1/BeniTTS_VTS-1.5.1-debug.apk"
+    "version": "1.5.2",
+    "apkUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/BeniTTS_VTS-1.5.2/BeniTTS_VTS-1.5.2-debug.apk"
   },
   "voices": {
     "mana": {
