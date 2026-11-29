@@ -1,7 +1,7 @@
 {
   "app": {
-    "version": "1.5.2",
-    "apkUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/BeniTTS_VTS-1.5.2/BeniTTS_VTS-1.5.2-debug.apk"
+    "version": "1.5.3",
+    "apkUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/BeniTTS_VTS-1.5.3/BeniTTS_VTS-1.5.3-debug.apk"
   },
   "voices": {
     "mana": {
@@ -19,11 +19,11 @@
       "zipUrl": ""
     },
     "vts-koochik": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "id": "vts-koochik",
       "label": "تشخیص گفتار فارسی (Shenava Koochik)",
-      "zipUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/vts-koochik-1.0.0/vts-koochik-1.0.0.zip",
-      "notes": "ماژول دیکته آفلاین. APK در این مخزن نیست."
+      "zipUrl": "https://github.com/BehnamFekri/BeniTTS-Updates/releases/download/vts-koochik-1.0.1/vts-koochik-1.0.1.zip",
+      "notes": "نسخه سبک int8 حدود ۱۲۶ مگابایت. مدل ۴۵۰ مگابایتی را جایگزین می‌کند."
     }
   }
 }
